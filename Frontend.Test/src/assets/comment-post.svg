@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Whale ocean illustration</title>
+  <desc id="desc">A friendly blue whale swimming in a calm ocean scene.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#c7e9ff"/>
+      <stop offset="1" stop-color="#eef9ff"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="whale" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#0f3f8f"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" rx="18" fill="url(#sky)"/>
+  <circle cx="118" cy="82" r="34" fill="#fde68a"/>
+  <path d="M0 235c76-34 132 32 210 2 96-37 154-15 236 3 92 20 148-43 234-12 68 25 126 18 220-8v300H0z" fill="url(#sea)"/>
+  <path d="M0 276c78 20 154 18 228 0 74-18 142-18 206 1 74 21 149 19 230-4 73-21 151-18 236 6" fill="none" stroke="#e0f2fe" stroke-width="9" stroke-linecap="round" opacity=".78"/>
+  <path d="M0 332c92 18 164 10 233-8 73-19 150-13 231 18 73 27 148 24 225-4 63-23 130-21 211 6" fill="none" stroke="#a7f3d0" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+  <g transform="translate(168 168)">
+    <path d="M426 145c46-45 95-73 144-84-7 43-28 78-62 105 41 17 70 46 87 86-51 0-99-19-143-57-37 62-113 104-235 104C85 299 0 245 0 169 0 93 87 35 218 35c96 0 171 28 208 110z" fill="url(#whale)"/>
+    <path d="M113 210c81 33 211 35 309-1-39 52-113 82-213 82-76 0-143-22-96-81z" fill="#bfdbfe" opacity=".92"/>
+    <circle cx="184" cy="120" r="12" fill="#06213f"/>
+    <circle cx="189" cy="115" r="4" fill="#fff"/>
+    <path d="M244 153c25 18 62 19 91 3" fill="none" stroke="#082f49" stroke-width="8" stroke-linecap="round"/>
+    <path d="M210 44c31-49 88-56 126-11-37 18-78 23-126 11z" fill="#1d4ed8"/>
+    <path d="M315 284c-3 45-29 74-78 85-1-47 25-75 78-85z" fill="#1d4ed8"/>
+  </g>
+  <g fill="none" stroke="#eff6ff" stroke-width="5" opacity=".88">
+    <circle cx="646" cy="142" r="12"/>
+    <circle cx="690" cy="104" r="8"/>
+    <circle cx="720" cy="153" r="14"/>
+    <circle cx="585" cy="102" r="7"/>
+  </g>
+  <g fill="#ffffff" opacity=".95">
+    <path d="M144 130c20-18 43-18 62 0-20-7-42-7-62 0z"/>
+    <path d="M708 66c26-20 56-20 82 0-26-8-55-8-82 0z"/>
+  </g>
+</svg>
